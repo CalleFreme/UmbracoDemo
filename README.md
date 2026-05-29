@@ -21,7 +21,7 @@ dotnet add MySite.csproj package uSync --version 17.*
 
 uSync is installed to serialize Umbraco settings such as document types, data types, templates, and related configuration to disk. This means we have a clean, versioned snapshot of the backoffice schema.
 
-Current configuration in [appsettings.json](appsettings.json) limits automatic export-on-save to settings items. That gives students a clean distinction between schema and content.
+Current configuration in [appsettings.json](appsettings.json) limits automatic export-on-save to settings items. That gives a clean distinction between schema and content.
 
 When you make schema changes in the backoffice:
 
