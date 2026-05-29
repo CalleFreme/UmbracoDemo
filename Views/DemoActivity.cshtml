@@ -1,0 +1,26 @@
+﻿@inherits Umbraco.Cms.Web.Common.Views.UmbracoViewPage
+@{
+    Layout = null;
+	var activityImage = Model.Value<IPublishedContent>("activityImage");
+	var activityImageAlt = activityImage?.Value<string>("altText") ?? string.Empty;
+}
+
+<!doctype html>
+<html lang="sv">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@Model.Value("title")</title>
+</head>
+<body>
+    <main>
+        <p><a href="/">Till startsidan</a></p>
+        <h1>@Model.Value("title")</h1>
+        <p>@Model.Value("summary")</p>
+        @if (activityImage != null)
+        {
+            <img src="@activityImage.GetCropUrl()" alt="@activityImageAlt" loading="lazy" />
+        }
+    </main>
+</body>
+</html>

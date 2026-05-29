@@ -1,0 +1,29 @@
+﻿@inherits Umbraco.Cms.Web.Common.Views.UmbracoViewPage
+@{
+    Layout = null;
+}
+
+<!doctype html>
+<html lang="sv">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@Model.Value("heading")</title>
+</head>
+<body>
+    <main>
+        <h1>@Model.Value("heading")</h1>
+        <p>@Model.Value("intro")</p>
+
+        <h2>Aktiviteter</h2>
+        <ul>
+            @foreach (var child in Model.Children())
+            {
+                <li>
+                    <a href="@child.Url()">@child.Name()</a>
+                </li>
+            }
+        </ul>
+    </main>
+</body>
+</html>
