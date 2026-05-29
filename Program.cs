@@ -26,3 +26,5 @@ app.UseUmbraco()
     });
 
 await app.RunAsync();
+
+partial class Program;
